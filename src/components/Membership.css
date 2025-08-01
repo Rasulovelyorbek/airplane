@@ -1,0 +1,10 @@
+.our{
+  padding: 24px;
+  background-color: rgba(245, 245, 245, 1);
+  border-radius: 20px;
+
+}
+.our:hover{
+  background-color: rgba(101, 98, 147, 1);
+  transform: ;
+}

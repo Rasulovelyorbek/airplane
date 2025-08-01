@@ -1,0 +1,5 @@
+.bg{
+  background: url(./img/header_bg.png) ;
+  background-size: cover;
+  min-height: 750px;
+}
